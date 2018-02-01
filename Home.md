@@ -7,4 +7,7 @@ Welcome to the RobotFramework wiki!
 
 # Webdriver geckodriver
 
+###Download the 'geckodriver'
 http://selenium-python.readthedocs.io/installation.html
+### Solution to WebDriverException: Message: 'geckodriver' executable needs to be in PATH.
+https://askubuntu.com/questions/870530/how-to-install-geckodriver-in-ubuntu
